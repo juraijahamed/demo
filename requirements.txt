@@ -1,0 +1,15 @@
+asgiref
+bottle
+cffi
+clr_loader
+Django
+django-cors-headers
+djangorestframework
+proxy_tools
+psycopg2-binary
+pycparser
+pythonnet
+pywebview
+sqlparse
+typing_extensions
+tzdata
